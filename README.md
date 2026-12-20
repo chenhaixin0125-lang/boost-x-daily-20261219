@@ -10,9 +10,9 @@ Play code: `makefun-cliff-bandana-heron`
 
 ## X posts
 
-1. https://x.com/bighaixin0125/status/2134560027969237135
-2. https://x.com/bighaixin0125/status/2134560312821186764
-3. https://x.com/bighaixin0125/status/2134560437245218878
-4. https://x.com/bighaixin0125/status/2134560507906662731
+1. https://x.com/bighaixin0125/status/2134573849568272450
+2. https://x.com/bighaixin0125/status/2134573786276172007
+3. https://x.com/bighaixin0125/status/2134573706836140451
+4. https://x.com/bighaixin0125/status/2134573609670840376
 
 Built with an AI agent for [make.fun](https://make.fun).
